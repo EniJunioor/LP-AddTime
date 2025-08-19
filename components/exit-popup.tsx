@@ -51,7 +51,7 @@ export function ExitPopup() {
           <h3 className="text-2xl font-bold text-slate-900 mb-4">Espere! Não vá embora ainda</h3>
 
           <p className="text-slate-600 mb-6">
-            Baixe nosso guia gratuito "Como Modernizar o Controle de Ponto da Sua Empresa" e descubra as melhores
+            Baixe nosso guia gratuito &ldquo;Como Modernizar o Controle de Ponto da Sua Empresa&rdquo; e descubra as melhores
             práticas do mercado.
           </p>
 
