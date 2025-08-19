@@ -6,9 +6,8 @@ export function Hero() {
   return (
     <>
       <Image
-        className="dark:invert"
-        src="/next.svg"
-        alt="Next.js logo"
+        src="/LogoAddtime.png"
+        alt="ADDtime logo"
         width={180}
         height={38}
         priority
