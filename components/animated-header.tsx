@@ -52,7 +52,7 @@ export function AnimatedHeader() {
           }`}>
             <img 
                               src="/LogoAddtime.png" 
-              alt="ADDtime" 
+              alt="Add Time" 
               className={`h-10 transition-all duration-500 ${
                 isScrolled ? "brightness-100" : "brightness-100" // Logo always normal color
               }`} 
@@ -83,8 +83,8 @@ export function AnimatedHeader() {
             ))}
           </nav>
 
-          {/* CTA Buttons */}
-          <div className="flex items-center gap-3">
+          {/* CTA Buttons - Hidden on mobile */}
+          <div className="hidden md:flex items-center gap-3">
             <Button 
               size="sm" 
               className={`px-6 py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-500 transform hover:scale-105 ${
@@ -99,21 +99,21 @@ export function AnimatedHeader() {
                 Falar Agora
               </a>
             </Button>
-
-            {/* Mobile menu button */}
-            <Button 
-              variant="ghost" 
-              size="sm" 
-              className={`md:hidden transition-all duration-500 ${
-                isScrolled 
-                  ? "text-slate-600 hover:text-blue-600 hover:bg-blue-50" 
-                  : "text-slate-800 hover:text-blue-600 hover:bg-blue-50" // Mobile icon always dark
-              }`}
-              onClick={() => setIsMenuOpen(!isMenuOpen)}
-            >
-              {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-            </Button>
           </div>
+
+          {/* Mobile menu button */}
+          <Button 
+            variant="ghost" 
+            size="sm" 
+            className={`md:hidden transition-all duration-500 ${
+              isScrolled 
+                ? "text-slate-600 hover:text-blue-600 hover:bg-blue-50" 
+                : "text-slate-800 hover:text-blue-600 hover:bg-blue-50" // Mobile icon always dark
+            }`}
+            onClick={() => setIsMenuOpen(!isMenuOpen)}
+          >
+            {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </Button>
         </div>
 
         {/* Mobile Navigation */}

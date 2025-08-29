@@ -1,6 +1,6 @@
 import { MinimalHero } from "@/components/hero-minimo"
 import { SimpleBenefits } from "@/components/beneficios-simples"
-import { BeautifulPricing } from "@/components/planos-cartoes"
+import { PricingPlans } from "@/components/pricing-plans"
 import { SimpleAbout } from "@/components/sobre-simples"
 import { WhatsAppButton } from "@/components/botao-whatsapp"
 import { ExitPopup } from "@/components/popup-saida"
@@ -15,7 +15,7 @@ export default function Home() {
       <MinimalHero />
       <InfiniteClientsCarousel />
       <SimpleBenefits />
-      <BeautifulPricing />
+      <PricingPlans />
       <SimpleAbout />
       <Footer />
       <WhatsAppButton />

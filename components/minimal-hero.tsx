@@ -1,8 +1,7 @@
 "use client"
 
 import { Button } from "@/components/ui/button"
-import { Badge } from "@/components/ui/badge"
-import { MessageCircle, ArrowRight, Sparkles, Clock, MapPin, CheckCircle, User, Smartphone } from 'lucide-react'
+import { MessageCircle, ArrowRight, Clock, MapPin, CheckCircle, User, Smartphone } from 'lucide-react'
 import { useState, useEffect } from "react"
 
 export function MinimalHero() {
@@ -59,14 +58,11 @@ export function MinimalHero() {
             <div className="lg:col-span-3 space-y-6 md:space-y-10 order-first">
               {/* Badge */}
               <div className="animate-fade-in">
-                <Badge className="bg-blue-100 text-blue-800 px-6 md:px-8 py-3 md:py-4 text-sm md:text-base font-medium border-0 rounded-full">
-                  <Sparkles className="mr-2 md:mr-3 h-4 md:h-5 w-4 md:w-5" />
-                  Sistema Inteligente
-                </Badge>
+                
               </div>
 
               {/* Main heading */}
-              <div className="space-y-4 md:space-y-8 animate-fade-in-up" style={{ animationDelay: '200ms' }}>
+              <div className="space-y-4 md:space-y-8 animate-fade-in-up mb-1 md:mb-0 px-2 sm:px-0 py-3 sm:py-0" style={{ animationDelay: '200ms' }}>
                 <h1 className="text-2xl sm:text-3xl md:text-5xl lg:text-6xl xl:text-7xl font-bold text-slate-900 leading-tight">
                   Controle de ponto{" "}
                   <span className="text-blue-600">inteligente</span>,
@@ -76,13 +72,13 @@ export function MinimalHero() {
                 </h1>
                 
                 <p className="text-base sm:text-lg md:text-xl lg:text-2xl text-slate-600 leading-relaxed">
-                Sua empresa está pronta para o digital em até 24h, com suporte real
-                e tecnologia acessível.
+                  Sua empresa está pronta para o digital em até 24h, com suporte real
+                  e tecnologia acessível.
                 </p>
               </div>
 
-              {/* CTA Button */}
-              <div className="animate-fade-in-up" style={{ animationDelay: '600ms' }}>
+              {/* CTA Button - Desktop/Tablet only */}
+              <div className="hidden md:block animate-fade-in-up" style={{ animationDelay: '600ms' }}>
                 <Button
                   size="lg"
                   className="bg-blue-600 hover:bg-blue-700 text-white px-8 md:px-16 py-6 md:py-8 text-lg md:text-2xl font-semibold rounded-full shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 group w-full md:w-auto"
@@ -111,7 +107,7 @@ export function MinimalHero() {
                         <span>{currentTime}</span>
                         <div className="flex items-center gap-1">
                           <div className="w-2 h-2 bg-green-400 rounded-full animate-pulse"></div>
-                          <span>ADDtime</span>
+                          <span>Add Time</span>
                         </div>
                       </div>
 
@@ -120,7 +116,7 @@ export function MinimalHero() {
                         {currentStep === 0 && (
                           <div className="text-center py-8">
                             <User className="h-16 w-16 mx-auto mb-4 text-blue-200" />
-                            <h3 className="text-white font-bold text-lg mb-2">Bem-vindo ao ADDtime</h3>
+                            <h3 className="text-white font-bold text-lg mb-2">Bem-vindo ao Add Time</h3>
                             <p className="text-blue-200 text-sm">Toque para registrar seu ponto</p>
                             <div className="mt-6 bg-white/20 rounded-full p-4 w-fit mx-auto animate-pulse">
                               <Clock className="h-8 w-8 text-white" />
@@ -212,11 +208,29 @@ export function MinimalHero() {
                 </div>
 
                 <div className="text-center mt-6">
-                  <h3 className="text-base md:text-xl lg:text-2xl font-bold text-slate-900 mb-2 md:mb-3">App ADDtime</h3>
+                  <h3 className="text-base md:text-xl lg:text-2xl font-bold text-slate-900 mb-2 md:mb-3">App Add Time</h3>
                   <p className="text-xs md:text-sm lg:text-lg text-slate-600">Registro simples e rápido</p>
                 </div>
               </div>
             </div>
+
+            {/* CTA Button - Mobile only below mockup */}
+            <div className="lg:col-span-3 order-last w-full block md:hidden">
+              <div className="mt-6">
+                <Button
+                  size="lg"
+                  className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-6 text-lg font-semibold rounded-full shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 group w-full"
+                  asChild
+                >
+                  <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+                    <MessageCircle className="mr-2 h-5 w-5" />
+                    Conheça nosso sistema!
+                    <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
+                  </a>
+                </Button>
+              </div>
+            </div>
+
           </div>
         </div>
       </div>

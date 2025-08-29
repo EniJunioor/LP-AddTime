@@ -14,7 +14,7 @@ export function Header() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <div className="flex items-center gap-4">
-            <img src="/LogoAddtime.png" alt="ADtime" className="h-8" />
+            <img src="/LogoAddtime.png" alt="Add Time" className="h-8" />
           </div>
 
           {/* Desktop Navigation */}
@@ -33,11 +33,11 @@ export function Header() {
             </a>
           </nav>
 
-          {/* CTA Buttons */}
-          <div className="flex items-center gap-3">
+          {/* CTA Buttons - Hidden on mobile */}
+          <div className="hidden md:flex items-center gap-3">
             <a
               href="tel:+5516999999999"
-              className="hidden sm:flex items-center gap-2 text-slate-600 hover:text-blue-600 transition-colors"
+              className="flex items-center gap-2 text-slate-600 hover:text-blue-600 transition-colors"
             >
               <Phone className="h-4 w-4" />
               <span className="text-sm font-medium">(16) 99999-9999</span>
@@ -46,16 +46,15 @@ export function Header() {
             <Button size="sm" className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg" asChild>
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
                 <MessageCircle className="mr-2 h-4 w-4" />
-                <span className="hidden sm:inline">Falar Agora</span>
-                <span className="sm:hidden">WhatsApp</span>
+                <span>Falar Agora</span>
               </a>
             </Button>
-
-            {/* Mobile menu button */}
-            <Button variant="ghost" size="sm" className="md:hidden" onClick={() => setIsMenuOpen(!isMenuOpen)}>
-              {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-            </Button>
           </div>
+
+          {/* Mobile menu button */}
+          <Button variant="ghost" size="sm" className="md:hidden" onClick={() => setIsMenuOpen(!isMenuOpen)}>
+            {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </Button>
         </div>
 
         {/* Mobile Navigation */}
