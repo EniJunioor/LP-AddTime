@@ -1,9 +1,9 @@
 "use client"
 
-import { useEffect, useState } from "react"
+import { useState, useEffect } from "react"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
-import { Clock, MapPin, Camera, CheckCircle, User, Calendar } from "lucide-react"
+import { Clock, Camera, User } from "lucide-react"
 import Image from "next/image"
 
 export function InteractiveDemo() {

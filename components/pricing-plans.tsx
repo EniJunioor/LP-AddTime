@@ -19,16 +19,16 @@ export function PricingPlans() {
       variants: [
         {
           key: "plano-1",
-          name: "Plano 1",
-          description: "Relógio de Ponto Facial EVO 40 / Biométrico Prox Blue s/ impressora",
+          name: "Básico",
+          description: "Solução essencial para pequenas empresas",
           price: "R$ 189,00",
           originalPrice: "R$ 199,00",
           period: "/mês",
           pricePerEmployee: "R$ 18,90 por funcionário",
           popular: false,
           features: [
-            { text: "Relógio de Ponto EVO 40", included: true },
-            { text: "Instalação e configuração", included: false },
+            { text: "Relógio de Ponto EVO 40", included: false },
+            { text: "Instalação e configuração", included: true },
             { text: "Instalação remota", included: true },
             { text: "Garantia balcão", included: true },
             { text: "Garantia estendida 24 meses", included: false },
@@ -44,8 +44,8 @@ export function PricingPlans() {
         },
         {
           key: "plano-2",
-          name: "Plano 2",
-          description: "Relógio de Ponto Facial EVO 40 / Biométrico Prox Blue s/ impressora",
+          name: "Profissional",
+          description: "Ideal para empresas em crescimento",
           price: "R$ 269,00",
           originalPrice: "R$ 284,00",
           period: "/mês",
@@ -53,7 +53,7 @@ export function PricingPlans() {
           popular: false,
           features: [
             { text: "Relógio de Ponto EVO 40", included: true },
-            { text: "Instalação e configuração", included: true },
+            { text: "Instalação e configuração", included: false },
             { text: "Instalação remota", included: true },
             { text: "Garantia balcão", included: true },
             { text: "Garantia estendida 24 meses", included: true },
@@ -69,8 +69,8 @@ export function PricingPlans() {
         },
         {
           key: "plano-3",
-          name: "Plano 3",
-          description: "Relógio de Ponto Facial EVO 40 / Biométrico Prox Blue s/ impressora",
+          name: "Premium",
+          description: "Solução completa com suporte total",
           price: "R$ 349,00",
           originalPrice: "R$ 463,00",
           period: "/mês",
@@ -102,12 +102,12 @@ export function PricingPlans() {
       variants: [
         {
           key: "plano-1",
-          name: "Plano 1",
-          description: "Relógio de Ponto Facial / Biométrico",
-          price: "R$ 495,00",
-          originalPrice: "R$ 519,00",
+          name: "Essencial",
+          description: "Controle básico para empresas médias",
+          price: "R$ 387,00",
+          originalPrice: "R$ 425,00",
           period: "/mês",
-          pricePerEmployee: "R$ 9,90 por funcionário",
+          pricePerEmployee: "R$ 12,90 por funcionário",
           popular: false,
           features: [
             { text: "Relógio de Ponto Facial", included: true },
@@ -127,13 +127,13 @@ export function PricingPlans() {
         },
         {
           key: "plano-2",
-          name: "Plano 2",
-          description: "Relógio de Ponto Facial EVO 40 / Biométrico Prox Blue s/ impressora",
-          price: "R$ 614,50",
-          originalPrice: "R$ 644,00",
+          name: "Recomendado",
+          description: "A escolha mais popular das empresas",
+          price: "R$ 487,00",
+          originalPrice: "R$ 447,00",
           period: "/mês",
-          pricePerEmployee: "R$ 12,29 por funcionário",
-          popular: false,
+          pricePerEmployee: "R$ 14,90 por funcionário",
+          popular: true,
           features: [
             { text: "Relógio de Ponto EVO 40", included: true },
             { text: "Instalação e configuração", included: true },
@@ -152,19 +152,19 @@ export function PricingPlans() {
         },
         {
           key: "plano-3",
-          name: "Plano 3",
-          description: "Relógio de Ponto Facial EVO 40 / Biométrico Prox Blue s/ impressora",
-          price: "R$ 899,50",
-          originalPrice: "R$ 1.339,00",
+          name: "Enterprise",
+          description: "Solução corporativa completa",
+          price: "R$ 597,00",
+          originalPrice: "R$ 900,00",
           period: "/mês",
-          pricePerEmployee: "R$ 17,99 por funcionário",
+          pricePerEmployee: "R$ 19,90 por funcionário",
           popular: false,
           features: [
-            { text: "Relógio de Ponto EVO 40", included: true },
+            { text: "Relógio de Ponto EVO 50", included: true },
             { text: "Instalação e configuração", included: true },
             { text: "Instalação remota", included: true },
             { text: "Garantia balcão", included: true },
-            { text: "Garantia estendida 24 meses", included: true },
+            { text: "Garantia estendida 36 meses", included: true },
             { text: "Manutenção in loco", included: true },
             { text: "Software Time Pro", included: true },
             { text: "Assinatura digital", included: true },
@@ -185,8 +185,8 @@ export function PricingPlans() {
       variants: [
         {
           key: "plano-1",
-          name: "Plano 1",
-          description: "Relógio de Ponto Facial / Biométrico",
+          name: "Starter",
+          description: "Ideal para empresas em expansão",
           price: "R$ 495,00",
           originalPrice: "R$ 519,00",
           period: "/mês",
@@ -210,15 +210,15 @@ export function PricingPlans() {
         },
         {
           key: "plano-2",
-          name: "Plano 2",
-          description: "Relógio de Ponto Facial EVO 40 / Biométrico Prox Blue s/ impressora",
+          name: "Business",
+          description: "Solução profissional para grandes equipes",
           price: "R$ 614,50",
           originalPrice: "R$ 644,00",
           period: "/mês",
           pricePerEmployee: "R$ 12,29 por funcionário",
           popular: false,
           features: [
-            { text: "Relógio de Ponto EVO 40", included: true },
+            { text: "Relógio de Ponto EVO 50", included: true },
             { text: "Instalação e configuração", included: true },
             { text: "Instalação remota", included: true },
             { text: "Garantia balcão", included: true },
@@ -235,19 +235,19 @@ export function PricingPlans() {
         },
         {
           key: "plano-3",
-          name: "Plano 3",
-          description: "Relógio de Ponto Facial EVO 40 / Biométrico Prox Blue s/ impressora",
+          name: "Corporate",
+          description: "Experiência premium para grandes empresas",
           price: "R$ 899,50",
           originalPrice: "R$ 1.339,00",
           period: "/mês",
           pricePerEmployee: "R$ 17,99 por funcionário",
           popular: false,
           features: [
-            { text: "Relógio de Ponto EVO 40", included: true },
+            { text: "Relógio de Ponto EVO 50", included: true },
             { text: "Instalação e configuração", included: true },
             { text: "Instalação remota", included: true },
             { text: "Garantia balcão", included: true },
-            { text: "Garantia estendida 24 meses", included: true },
+            { text: "Garantia estendida 36 meses", included: true },
             { text: "Manutenção in loco", included: true },
             { text: "Software Time Pro", included: true },
             { text: "Assinatura digital", included: true },
@@ -291,8 +291,17 @@ export function PricingPlans() {
           {planGroups.map((group, index) => (
             <div
               key={index}
-              className="relative bg-white rounded-3xl shadow-xl border-0 overflow-hidden transition-all duration-300 hover:shadow-2xl hover:scale-105"
+              className={`relative bg-white rounded-3xl shadow-xl border-0 overflow-hidden transition-all duration-300 hover:shadow-2xl hover:scale-105 ${
+                index === 1 ? 'ring-4 ring-blue-500 ring-opacity-50 scale-105 shadow-2xl' : ''
+              }`}
             >
+              {/* Popular Badge */}
+              {index === 1 && (
+                <div className="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-20">
+                  
+                </div>
+              )}
+
               {/* Header with gradient */}
               <div className={`bg-gradient-to-r ${group.color} p-8 text-white relative overflow-hidden`}>
                 <div className="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -mr-16 -mt-16"></div>
@@ -304,7 +313,7 @@ export function PricingPlans() {
                   </div>
                   <div className="text-white/80 text-sm">{group.employees}</div>
 
-                  <Tabs defaultValue={`${group.title}-${group.variants[0].key}`} className="mt-6">
+                  <Tabs defaultValue={`${group.title}-plano-1`} className="mt-6">
                     <TabsList className="bg-white/10">
                       {group.variants.map((v) => (
                         <TabsTrigger key={`${group.title}-${v.key}`} value={`${group.title}-${v.key}`} className="data-[state=active]:bg-white data-[state=active]:text-slate-900 text-white">
@@ -316,6 +325,7 @@ export function PricingPlans() {
                     {group.variants.map((v) => (
                       <TabsContent key={`${group.title}-${v.key}`} value={`${group.title}-${v.key}`}>
                         <div className="mt-4">
+                          <p className="text-white/90 text-sm mb-3 font-medium text-center">{v.description}</p>
                           {v.originalPrice && (
                             <div className="text-white/70 line-through text-sm mb-1">De {v.originalPrice}</div>
                           )}
@@ -333,7 +343,7 @@ export function PricingPlans() {
 
               {/* Body */}
               <div className="p-8">
-                <Tabs defaultValue={`${group.title}-${group.variants[0].key}`}>
+                <Tabs defaultValue={`${group.title}-plano-1`}>
                   {group.variants.map((v) => (
                     <TabsContent key={`${group.title}-${v.key}`} value={`${group.title}-${v.key}`}>
                       <div className="space-y-4 mb-8">
@@ -352,15 +362,15 @@ export function PricingPlans() {
                       </div>
                       <Button
                         className={`w-full py-3 font-semibold rounded-xl transition-all duration-300 ${
-                          v.popular
-                            ? "bg-blue-600 hover:bg-blue-700 text-white shadow-lg hover:shadow-xl"
+                          index === 1
+                            ? "bg-blue-600 hover:bg-blue-700 text-white shadow-lg hover:shadow-xl transform hover:scale-105"
                             : "bg-slate-100 hover:bg-slate-200 text-slate-900"
                         }`}
                         asChild
                       >
                         <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
                           <MessageCircle className="mr-2 h-4 w-4" />
-                          Contratar Agora
+                          {index === 1 ? "Escolher Este Plano" : "Contratar Agora"}
                         </a>
                       </Button>
                     </TabsContent>
@@ -399,7 +409,7 @@ export function PricingPlans() {
                 <h3 className="text-2xl font-bold text-slate-900 mb-2">{planGroups[currentPlan].title}</h3>
                 <div className="text-sm text-slate-500 mb-4">{planGroups[currentPlan].employees}</div>
 
-                <Tabs defaultValue={`${planGroups[currentPlan].title}-${planGroups[currentPlan].variants[0].key}`}>
+                <Tabs defaultValue={`${planGroups[currentPlan].title}-plano-1`}>
                   <TabsList>
                     {planGroups[currentPlan].variants.map((v) => (
                       <TabsTrigger key={`${planGroups[currentPlan].title}-${v.key}`} value={`${planGroups[currentPlan].title}-${v.key}`}>{v.name}</TabsTrigger>
@@ -409,6 +419,7 @@ export function PricingPlans() {
                   {planGroups[currentPlan].variants.map((v) => (
                     <TabsContent key={`${planGroups[currentPlan].title}-${v.key}`} value={`${planGroups[currentPlan].title}-${v.key}`}>
                       <div className="mt-4">
+                        <p className="text-slate-700 text-sm mb-3 font-medium text-center">{v.description}</p>
                         {v.originalPrice && (
                           <div className="text-slate-400 line-through text-sm mb-1">De {v.originalPrice}</div>
                         )}

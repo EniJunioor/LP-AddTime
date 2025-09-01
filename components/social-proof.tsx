@@ -8,7 +8,7 @@ export function SocialProof() {
 
   useEffect(() => {
     const interval = setInterval(() => {
-      setLiveCount((prev) => Math.floor(Math.random() * 20) + 8)
+      setLiveCount(() => Math.floor(Math.random() * 20) + 8)
     }, 5000)
     return () => clearInterval(interval)
   }, [])
